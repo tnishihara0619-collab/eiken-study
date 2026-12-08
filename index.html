@@ -1,0 +1,657 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><title>英検 合格トレーニング</title><style> *{box-sizing:border-box}body{margin:0;background:#f0f5fb;color:#172c46;font:16px system-ui,sans-serif}main{max-width:620px;margin:auto;padding:18px}header{background:#174b8b;color:white;padding:22px;border-radius:18px}h1{font-size:24px;margin:0}h2{font-size:19px}section{background:white;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 8px #1231}button,select,input{font:inherit;padding:13px;border:1px solid #b9c8da;border-radius:10px;background:white;color:inherit;max-width:100%}button{cursor:pointer;min-height:46px}button.primary{background:#1759a5;color:white;border:0;width:100%;margin:5px 0}label{display:block;margin:10px 0}select{width:100%}.options button{display:block;width:100%;text-align:left;margin:9px 0}.good{background:#d8f5e2!important}.bad{background:#ffe0e0!important}.muted{font-size:13px;color:#52667d}.stats{display:flex;justify-content:space-around;text-align:center;gap:8px}.stats b{display:block;font-size:25px}a{color:#1759a5}progress{width:100%}#feedback{line-height:1.7}button:disabled{opacity:.85} </style><main><header><h1>英検 合格トレーニング</h1><div>3級・準2級｜非公式学習アプリ</div></header><div id="app"></div></main><script>
+const raw3=`accident|事故
+activity|活動
+actor|俳優
+address|住所
+adult|大人
+advice|助言
+airport|空港
+animal|動物
+answer|答え
+area|地域
+artist|芸術家
+bakery|パン屋
+bank|銀行
+beach|浜辺
+bicycle|自転車
+blanket|毛布
+bridge|橋
+building|建物
+business|事業
+calendar|暦
+capital|首都
+castle|城
+chance|機会
+church|教会
+classmate|同級生
+clerk|店員
+clothes|衣服
+cloud|雲
+coin|硬貨
+college|大学
+concert|演奏会
+contest|競技会
+corner|角
+country|国
+cousin|いとこ
+crowd|群衆
+culture|文化
+customer|客
+danger|危険
+daughter|娘
+dentist|歯医者
+desert|砂漠
+dessert|デザート
+dictionary|辞書
+difference|違い
+direction|方向
+drawer|引き出し
+dream|夢
+earthquake|地震
+elevator|エレベーター
+engineer|技師
+entrance|入り口
+envelope|封筒
+environment|環境
+event|行事
+example|例
+exit|出口
+experience|経験
+factory|工場
+festival|祭り
+field|野原
+finger|指
+flight|航空便
+floor|床
+forest|森
+future|未来
+garage|車庫
+garbage|ごみ
+gift|贈り物
+goal|目標
+grade|成績
+guest|招待客
+habit|習慣
+health|健康
+heart|心臓
+history|歴史
+hobby|趣味
+holiday|休日
+hometown|故郷
+housework|家事
+husband|夫
+idea|考え
+information|情報
+insect|昆虫
+island|島
+joke|冗談
+kitchen|台所
+language|言語
+lawyer|弁護士
+leaf|葉
+lesson|授業
+library|図書館
+life|人生
+luck|運
+machine|機械
+magazine|雑誌
+market|市場
+meal|食事
+medicine|薬
+meeting|会議
+memory|記憶
+message|伝言
+mirror|鏡
+mistake|間違い
+museum|博物館
+nature|自然
+neighbor|隣人
+noise|騒音
+novel|小説
+nurse|看護師
+ocean|大洋
+opinion|意見
+passenger|乗客
+peace|平和
+pilot|操縦士
+planet|惑星
+poem|詩
+pond|池
+price|値段
+principal|校長
+prize|賞
+problem|問題
+promise|約束
+reason|理由
+recipe|調理法
+report|報告
+result|結果
+roof|屋根
+rule|規則
+schedule|予定
+science|科学
+season|季節
+secret|秘密
+sentence|文
+shape|形
+shelf|棚
+skill|技能
+speech|演説
+stage|舞台
+stamp|切手
+storm|嵐
+subject|教科
+temperature|温度
+temple|寺
+theater|劇場
+throat|のど
+ticket|切符
+tourist|観光客
+tradition|伝統
+traffic|交通
+trouble|困難
+umbrella|傘
+uniform|制服
+vacation|休暇
+valley|谷
+village|村
+voice|声
+wallet|財布
+weather|天気
+wedding|結婚式
+wing|翼
+wood|木材
+agree|同意する
+arrive|到着する
+borrow|借りる
+bring|持ってくる
+build|建てる
+cancel|取り消す
+carry|運ぶ
+celebrate|祝う
+choose|選ぶ
+collect|集める
+continue|続ける
+count|数える
+decide|決める
+decorate|飾る
+discover|発見する
+explain|説明する
+feed|えさを与える
+fix|修理する
+forget|忘れる
+gather|集まる
+graduate|卒業する
+guess|推測する
+happen|起こる
+hide|隠す
+imagine|想像する
+introduce|紹介する
+invent|発明する
+invite|招待する
+join|参加する
+lend|貸す
+lose|失う
+notice|気づく
+prepare|準備する
+protect|守る
+receive|受け取る
+recycle|再利用する
+relax|くつろぐ
+remember|思い出す
+rent|賃借りする
+repeat|繰り返す
+return|戻る
+save|節約する
+share|分け合う
+solve|解決する
+spend|費やす
+support|支援する
+translate|翻訳する
+understand|理解する
+waste|無駄にする
+worry|心配する
+absent|欠席の
+afraid|恐れて
+brave|勇敢な
+careful|注意深い
+comfortable|快適な
+convenient|便利な
+crowded|混雑した
+dangerous|危険な
+delicious|おいしい
+empty|空の
+expensive|高価な
+famous|有名な
+foreign|外国の
+fresh|新鮮な
+friendly|親しみやすい
+healthy|健康な
+honest|正直な
+huge|巨大な
+important|重要な
+impossible|不可能な
+international|国際的な
+local|地元の
+lonely|寂しい
+necessary|必要な
+nervous|緊張した
+polite|礼儀正しい
+popular|人気のある
+proud|誇りに思って
+quiet|静かな
+similar|似ている
+strange|奇妙な
+terrible|ひどい
+useful|役に立つ
+abroad|外国に
+actually|実際に
+already|すでに
+especially|特に
+finally|ついに
+instead|代わりに
+perhaps|たぶん
+recently|最近
+suddenly|突然
+usually|たいてい
+without|なしで
+although|だけれども`;
+const raw2=`ability|能力
+absence|不在
+access|利用する権利
+achievement|達成
+advantage|利点
+advertisement|広告
+agreement|合意
+agriculture|農業
+amount|量
+analysis|分析
+ancestor|祖先
+application|申請
+appointment|予約
+argument|議論
+atmosphere|大気
+attitude|態度
+audience|聴衆
+authority|権限
+average|平均
+behavior|行動
+benefit|利益
+border|国境
+budget|予算
+campaign|運動
+career|職業経歴
+cause|原因
+challenge|課題
+characteristic|特徴
+citizen|市民
+climate|気候
+committee|委員会
+communication|意思疎通
+community|地域社会
+competition|競争
+condition|状態
+conference|会議
+confidence|自信
+consequence|結果
+construction|建設
+consumer|消費者
+contact|連絡
+contract|契約
+contribution|貢献
+crime|犯罪
+crisis|危機
+damage|損害
+debate|討論
+decision|決定
+degree|程度
+demand|需要
+department|部門
+description|記述
+development|発展
+disaster|災害
+disease|病気
+distance|距離
+economy|経済
+education|教育
+effect|効果
+effort|努力
+emergency|緊急事態
+employee|従業員
+energy|エネルギー
+equipment|設備
+evidence|証拠
+exchange|交換
+expert|専門家
+facility|施設
+factor|要因
+failure|失敗
+feature|特色
+finance|財政
+freedom|自由
+fuel|燃料
+generation|世代
+government|政府
+growth|成長
+industry|産業
+influence|影響
+injury|けが
+instruction|指示
+insurance|保険
+issue|論点
+knowledge|知識
+labor|労働
+limit|限界
+material|材料
+method|方法
+movement|運動
+obstacle|障害
+opportunity|機会
+organization|組織
+origin|起源
+population|人口
+poverty|貧困
+pressure|圧力
+process|過程
+production|生産
+progress|進歩
+purpose|目的
+quality|品質
+quantity|数量
+relationship|関係
+research|研究
+resource|資源
+responsibility|責任
+risk|危険性
+salary|給料
+service|サービス
+society|社会
+solution|解決策
+source|供給源
+standard|基準
+strategy|戦略
+strength|強み
+success|成功
+survey|調査
+technology|技術
+treatment|治療
+value|価値
+variety|多様性
+accept|受け入れる
+achieve|達成する
+admit|認める
+advise|助言する
+affect|影響を与える
+allow|許す
+announce|発表する
+apply|応募する
+appreciate|感謝する
+avoid|避ける
+behave|振る舞う
+compare|比較する
+complain|不平を言う
+complete|完成させる
+consider|検討する
+contain|含む
+contribute|貢献する
+control|制御する
+create|創造する
+decrease|減少する
+deliver|配達する
+depend|依存する
+describe|描写する
+destroy|破壊する
+develop|発展させる
+discuss|議論する
+encourage|励ます
+establish|設立する
+examine|調べる
+exist|存在する
+expect|予期する
+express|表現する
+fail|失敗する
+force|強制する
+identify|特定する
+improve|改善する
+include|含める
+increase|増加する
+indicate|示す
+inform|知らせる
+manage|管理する
+mention|言及する
+observe|観察する
+offer|申し出る
+operate|操作する
+organize|組織する
+participate|参加する
+persuade|説得する
+predict|予測する
+prevent|防ぐ
+produce|生産する
+prove|証明する
+provide|提供する
+realize|悟る
+recognize|認識する
+recommend|推薦する
+reduce|減らす
+refuse|拒否する
+remain|残る
+remove|取り除く
+replace|取り替える
+require|必要とする
+respond|返答する
+select|選択する
+separate|分離する
+suggest|提案する
+supply|供給する
+survive|生き残る
+treat|扱う
+achievable|達成可能な
+accurate|正確な
+active|活動的な
+available|利用可能な
+aware|気づいている
+basic|基本的な
+certain|確かな
+complex|複雑な
+creative|創造的な
+curious|好奇心の強い
+effective|効果的な
+efficient|効率的な
+entire|全体の
+equal|等しい
+essential|不可欠な
+familiar|よく知っている
+flexible|柔軟な
+formal|正式な
+independent|独立した
+likely|ありそうな
+major|主要な
+modern|現代の
+negative|否定的な
+ordinary|普通の
+particular|特定の
+positive|肯定的な
+previous|以前の
+private|私的な
+proper|適切な
+responsible|責任がある
+serious|深刻な
+social|社会的な
+specific|具体的な
+successful|成功した
+suitable|適した
+valuable|価値のある
+various|さまざまな
+approximately|およそ
+completely|完全に
+directly|直接に
+gradually|徐々に
+immediately|直ちに
+particularly|特に
+properly|適切に
+rarely|めったにない
+therefore|したがって`;
+const idi3=`a lot of|たくさんの
+at first|最初は
+at last|ついに
+at least|少なくとも
+at once|すぐに
+be good at|得意である
+be interested in|興味がある
+be afraid of|恐れる
+be proud of|誇りに思う
+be different from|異なる
+be famous for|有名である
+be late for|遅刻する
+be full of|いっぱいである
+by bus|バスで
+by oneself|一人で
+come from|出身である
+for example|例えば
+get up|起きる
+give up|諦める
+go out|外出する
+grow up|成長する
+have to|しなければならない
+hear from|連絡をもらう
+how about|はどうですか
+in front of|の前に
+in time|間に合って
+look at|を見る
+look for|を探す
+look after|世話をする
+look forward to|楽しみにする
+listen to|を聞く
+on foot|徒歩で
+on time|時間どおりに
+pick up|拾う
+put on|身につける
+right now|今すぐ
+sit down|座る
+take care of|世話をする
+take off|離陸する
+turn on|つける
+turn off|消す
+wait for|を待つ
+wake up|目を覚ます
+would like to|したい`;
+const idi2=`according to|によると
+as a result|結果として
+as soon as|するとすぐに
+as well as|だけでなく
+at the moment|今のところ
+be about to|まさにしようとしている
+be aware of|気づいている
+be based on|に基づく
+be capable of|する能力がある
+be familiar with|をよく知っている
+be in charge of|担当している
+be likely to|しそうである
+be made of|でできている
+be responsible for|に責任がある
+be satisfied with|に満足している
+be supposed to|することになっている
+be used to|に慣れている
+break down|故障する
+by accident|偶然に
+by mistake|誤って
+call off|中止する
+carry out|実行する
+catch up with|追いつく
+come across|偶然出会う
+come up with|思いつく
+concentrate on|集中する
+consist of|から成る
+deal with|対処する
+depend on|次第である
+die out|絶滅する
+even if|たとえでも
+fall asleep|眠りに落ちる
+figure out|理解する
+fill out|記入する
+find out|見つけ出す
+for instance|例えば
+from now on|これからは
+get along with|とうまくやる
+get rid of|取り除く
+go through|経験する
+had better|したほうがよい
+hand in|提出する
+in advance|前もって
+in fact|実際は
+in order to|するために
+in spite of|にもかかわらず
+keep up with|遅れずについていく
+lead to|につながる
+look into|調べる
+look up to|尊敬する
+make a decision|決定する
+make an effort|努力する
+make sense|意味が通じる
+make sure|確かめる
+no longer|もはやない
+on average|平均して
+on purpose|わざと
+out of order|故障して
+pay attention to|注意を払う
+point out|指摘する
+put off|延期する
+put up with|我慢する
+rely on|頼る
+run out of|使い果たす
+set up|設立する
+show up|姿を現す
+so far|今までのところ
+stand for|を表す
+succeed in|成功する
+suffer from|苦しむ
+take after|親などに似ている
+take place|行われる
+tend to|する傾向がある
+throw away|捨てる
+turn down|断る
+used to|以前はしたものだ
+would rather|むしろしたい`;
+const grammar=`3|She ___ tennis every Sunday.|plays|play|playing|played|三人称単数の現在形には s を付ける。|彼女は毎週日曜にテニスをします。
+3|I ___ to Kyoto yesterday.|went|go|gone|going|yesterday は過去形の目印。|昨日京都へ行きました。
+3|They ___ watching TV now.|are|is|am|be|複数主語の進行形は are + ing。|彼らは今テレビを見ています。
+3|My bag is ___ than yours.|heavier|heavy|heaviest|more heavy|heavy の比較級は heavier。|私のかばんはあなたのより重い。
+3|This is the ___ building in town.|tallest|taller|tall|most tall|the + 最上級。|これは町で最も高い建物です。
+3|I want ___ English.|to learn|learn|learned|to learning|want + to 不定詞。|英語を学びたいです。
+3|She enjoys ___ books.|reading|to read|read|reads|enjoy の後は動名詞。|彼女は読書を楽しみます。
+3|This letter was ___ by Ken.|written|wrote|write|writing|受動態は be + 過去分詞。|この手紙はケンによって書かれました。
+3|Have you ever ___ to Canada?|been|went|go|going|have been to は訪問経験。|カナダに行ったことがありますか。
+3|I have lived here ___ 2020.|since|for|during|until|起点には since。|2020年からここに住んでいます。
+3|We have known him ___ three years.|for|since|at|on|期間には for。|彼とは3年来の知り合いです。
+3|You must ___ your homework.|do|does|doing|did|助動詞の後は原形。|宿題をしなければなりません。
+3|There ___ two cats under the table.|are|is|am|be|複数名詞には there are。|テーブルの下に猫が2匹います。
+3|I don't have ___ money.|any|many|a few|every|否定文の不定量には any。|お金を持っていません。
+3|How ___ water do you need?|much|many|long|often|不可算名詞の量は how much。|水はどれくらい必要ですか。
+3|The boy ___ is running is my brother.|who|which|where|when|人を先行詞とする主格関係代名詞 who。|走っている少年は弟です。
+3|This is the book ___ I bought yesterday.|which|who|where|when|物を先行詞とする関係代名詞 which。|これは昨日買った本です。
+3|I was tired, ___ I went to bed early.|so|but|or|because|結果を導く so。|疲れていたので早く寝ました。
+3|Please tell me ___ you live.|where|what|who|which|間接疑問文 where + 主語 + 動詞。|どこに住んでいるか教えてください。
+3|If it rains tomorrow, we ___ stay home.|will|would have|were|have been|未来の条件節は現在形、主節は will など。|明日雨なら家にいます。
+p2|I look forward to ___ you.|seeing|see|saw|seen|look forward to の to は前置詞。|会えるのを楽しみにしています。
+p2|She is used to ___ early.|getting up|get up|got up|gets up|be used to + 動名詞。|彼女は早起きに慣れています。
+p2|He used to ___ here.|live|living|lived|lives|used to + 原形は過去の習慣。|彼は以前ここに住んでいました。
+p2|The news made me ___.|happy|happily|happiness|to happy|make + O + 形容詞。|その知らせでうれしくなりました。
+p2|My teacher told me ___ harder.|to study|study|studying|studied|tell + O + to 不定詞。|先生はもっと勉強するように言いました。
+p2|I had my bike ___ yesterday.|repaired|repair|repairing|to repair|have + O + 過去分詞は依頼などを表す。|昨日自転車を修理してもらいました。
+p2|The man ___ near the door is my uncle.|standing|stands|stood|stand|現在分詞による後置修飾。|ドアの近くに立っている男性はおじです。
+p2|The pictures ___ by her are beautiful.|taken|taking|took|take|過去分詞による後置修飾。|彼女が撮った写真は美しいです。
+p2|I had already eaten when he ___.|arrived|arrives|has arrived|will arrive|過去完了は過去の基準時より前の出来事。|彼が着いた時にはすでに食事を済ませていました。
+p2|It is important ___ us to protect nature.|for|of|at|by|It is + 形容詞 + for + 人 + to 不定詞。|自然を守ることは私たちにとって重要です。
+p2|It was kind ___ you to help me.|of|for|at|with|人の性質を評価する kind は of + 人。|手伝ってくれて親切でした。
+p2|The box is too heavy for me ___.|to carry|carry|carrying|carried|too ... to は〜すぎてできない。|箱は重すぎて運べません。
+p2|He is old enough ___ a car.|to drive|driving|drive|drove|形容詞 + enough + to 不定詞。|彼は車を運転できる年齢です。
+p2|Neither Ken nor Emi ___ at home now.|is|are being|am|be|neither A nor B は近い主語に一致する。|ケンもエミも今は家にいません。
+p2|I wonder ___ she will come or not.|whether|that|what|which|whether ... or not は〜かどうか。|彼女が来るかどうか気になります。
+p2|We stayed home ___ the heavy rain.|because of|because|although|so|because of の後は名詞句。|大雨のため家にいました。
+p2|He left early ___ he could catch the train.|so that|even if|unless|although|so that は目的を表す。|電車に間に合うよう早く出ました。
+p2|If I ___ you, I would apologize.|were|am|will be|have been|仮定法過去では If I were you が定型。|私があなたなら謝ります。
+p2|She has been ___ for two hours.|studying|study|studied|studies|現在完了進行形は have been + ing。|彼女は2時間勉強し続けています。
+p2|This is the town ___ I was born.|where|which|who|what|場所を表す関係副詞 where。|ここは私が生まれた町です。`;
+const bank=[];function add(raw,g,c){for(const line of raw.split('\n')){let [term,meaning]=line.split('|');if(term&&meaning&&!bank.some(x=>x.c===c&&x.term===term))bank.push({id:g+'-'+c+'-'+term,g,c,term,meaning})}}add(raw3,'3','単語');add(raw2,'p2','単語');add(idi3,'3','熟語');add(idi2,'p2','熟語');for(const line of grammar.split('\n')){const [g,term,meaning,a,b,c,ex,ja]=line.split('|');bank.push({id:g+'-文法-'+term,g,c:'文法',term,meaning,wrong:[a,b,c],ex,ja})}
+const key='eiken-study-v1';let state={};try{state=JSON.parse(localStorage.getItem(key)||'{}')}catch{};let queue=[],pos=0,score=0,locked=false;const app=document.getElementById('app');const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{alert('保存できません。ブラウザ設定を確認してください。')}}function stats(){let v=Object.values(state);return {n:v.filter(x=>x.total).length,total:v.reduce((a,x)=>a+(x.total||0),0),ok:v.reduce((a,x)=>a+(x.ok||0),0),bad:v.filter(x=>x.miss&&x.streak<3).length}}function home(){let s=stats();app.innerHTML=`<section class="stats"><div><b>${s.n}/${bank.length}</b>学習済み</div><div><b>${s.total?Math.round(s.ok/s.total*100):0}%</b>正答率</div><div><b>${s.bad}</b>要復習</div></section><section><h2>問題に挑戦</h2><label>級<select id="grade"><option value="all">3級・準2級</option><option value="3">3級</option><option value="p2">準2級</option></select></label><label>分野<select id="cat"><option value="all">全分野</option><option>単語</option><option>熟語</option><option>文法</option></select></label><label>問題数<select id="count">${[10,20,50,100].map(n=>`<option>${n}</option>`).join('')}</select></label><button class="primary" onclick="start('all')">通常学習</button><button class="primary" onclick="start('bad')">間違えた問題を復習</button><button class="primary" onclick="start('new')">未学習の問題</button></section><section><button onclick="historyView()">学習履歴・苦手分析</button> <button onclick="dictionary()">単語・熟語帳</button><h2>収録状況</h2>${['単語','熟語','文法'].map(c=>`<p>${c}：${bank.filter(x=>x.c===c).length}項目</p>`).join('')}<p class="muted">初版・独自問題。公式出題範囲の完全網羅ではありません。学習履歴はこのブラウザに保存されます。</p><a href="https://www.eiken.or.jp/eiken/exam/grade_3/" target="_blank" rel="noopener">3級公式過去問</a>　<a href="https://www.eiken.or.jp/eiken/exam/grade_p2/" target="_blank" rel="noopener">準2級公式過去問</a></section>`}function start(mode){let g=document.getElementById('grade').value,c=document.getElementById('cat').value,n=+document.getElementById('count').value;queue=shuffle(bank.filter(x=>(g==='all'||x.g===g)&&(c==='all'||x.c===c)&&(mode==='all'||mode==='new'&&!state[x.id]?.total||mode==='bad'&&state[x.id]?.miss&&state[x.id].streak<3))).slice(0,n);if(!queue.length){alert('対象の問題はありません。');return}pos=score=0;question()}function question(){locked=false;let q=queue[pos];let wrong=q.wrong||shuffle([...new Set(bank.filter(x=>x.c===q.c&&x.meaning!==q.meaning).map(x=>x.meaning))]).slice(0,3);let options=shuffle([q.meaning,...wrong]);app.innerHTML=`<section><button onclick="home()">ホーム</button><p>${pos+1} / ${queue.length} 問　正解 ${score}　${q.g==='3'?'3級':'準2級'}・${q.c}</p><progress value="${pos+1}" max="${queue.length}"></progress><h2>${esc(q.term)}</h2><p>${q.c==='文法'?'空欄に入る語句を選んでください。':'最も適切な日本語の意味を選んでください。'}</p><button onclick="speak(queue[pos].term)">🔊 発音</button><div class="options">${options.map((x,i)=>`<button data-i="${i}">${esc(x)}</button>`).join('')}</div><div id="feedback"></div></section>`;document.querySelectorAll('.options button').forEach((b,i)=>b.onclick=()=>answer(q,options,i))}function answer(q,options,i){if(locked)return;locked=true;let correct=options[i]===q.meaning;if(correct)score++;let r=state[q.id]||{total:0,ok:0,miss:0,streak:0,days:{}};r.total++;r.ok+=+correct;r.miss+=+!correct;r.streak=correct?r.streak+1:0;let d=new Date().toLocaleDateString('sv-SE');r.days=r.days||{};let day=r.days[d]||[0,0];day[0]++;day[1]+=+correct;r.days[d]=day;state[q.id]=r;save();document.querySelectorAll('.options button').forEach((b,j)=>{b.disabled=true;if(options[j]===q.meaning)b.classList.add('good');else if(j===i)b.classList.add('bad')});document.getElementById('feedback').innerHTML=`<h2>${correct?'⭕ 正解':'❌ 不正解'}</h2><p>正解：${esc(q.meaning)}</p><p>${esc(q.ex||q.term+'：'+q.meaning)}</p>${q.ja?`<p>${esc(q.ja)}</p>`:''}<button class="primary" onclick="next()">${pos+1===queue.length?'結果を見る':'次の問題'}</button>`}function next(){if(++pos<queue.length)question();else app.innerHTML=`<section><h2>学習結果</h2><h1>${score} / ${queue.length} 正解</h1><p>正答率 ${Math.round(score/queue.length*100)}%</p><button class="primary" onclick="home()">ホームへ</button></section>`}function speak(t){if('speechSynthesis'in window){let u=new SpeechSynthesisUtterance(t);u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u)}}function historyView(){let days={};for(let r of Object.values(state))for(let [d,v] of Object.entries(r.days||{})){let a=days[d]||[0,0];a[0]+=v[0];a[1]+=v[1];days[d]=a}app.innerHTML=`<section><button onclick="home()">ホーム</button><h2>分野別正答率</h2>${['単語','熟語','文法'].map(c=>{let a=bank.filter(q=>q.c===c).map(q=>state[q.id]||{});let n=a.reduce((s,r)=>s+(r.total||0),0),k=a.reduce((s,r)=>s+(r.ok||0),0);return `<p>${c}：${n?k+'/'+n+'（'+Math.round(k/n*100)+'%）':'未学習'}</p>`}).join('')}<h2>日別履歴</h2>${Object.keys(days).sort().reverse().map(d=>`<p>${esc(d)}：${days[d][1]}/${days[d][0]} 正解</p>`).join('')||'まだ履歴はありません。'}<h2>間違い履歴</h2>${bank.filter(q=>state[q.id]?.miss).map(q=>`<p>${esc(q.term)}：${esc(q.meaning)}　誤答${state[q.id].miss}回／${state[q.id].streak>=3?'克服済み':'要復習'}</p>`).join('')||'まだありません。'}<button onclick="backup()">履歴を保存</button> <label>履歴を復元<input type="file" accept=".json" onchange="restore(this)"></label></section>`}function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state)],{type:'application/json'}));a.download='eiken-history.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}async function restore(input){try{let obj=JSON.parse(await input.files[0].text());if(!obj||Array.isArray(obj)||typeof obj!=='object'||Object.entries(obj).some(([k,v])=>!bank.some(q=>q.id===k)||!v||!['total','ok','miss','streak'].every(f=>Number.isInteger(v[f])&&v[f]>=0)))throw Error();if(confirm('現在の履歴を上書きしますか？')){state=obj;save();historyView()}}catch{alert('履歴ファイルが正しくありません。')}}function dictionary(){app.innerHTML='<section><button onclick="home()">ホーム</button><h2>単語・熟語帳</h2><input id="search" placeholder="英語・日本語で検索" oninput="renderWords()"><div id="words"></div></section>';renderWords()}function renderWords(){let s=document.getElementById('search').value.toLowerCase();let a=bank.filter(q=>q.c!=='文法'&&(q.term.toLowerCase().includes(s)||q.meaning.includes(s)));document.getElementById('words').innerHTML=`<p>${a.length}件（最大100件表示）</p>`+a.slice(0,100).map(q=>`<p><button data-term="${esc(q.term)}">🔊</button> <b>${esc(q.term)}</b>　${esc(q.meaning)}</p>`).join('');document.querySelectorAll('[data-term]').forEach(b=>b.onclick=()=>speak(b.dataset.term))}home();</script></html>
